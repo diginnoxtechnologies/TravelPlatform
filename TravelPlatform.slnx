@@ -1,0 +1,32 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/BuildingBlocks/">
+    <Project Path="src/BuildingBlocks/TravelPlatform.BuildingBlocks.Caching/TravelPlatform.BuildingBlocks.Caching.csproj" />
+    <Project Path="src/BuildingBlocks/TravelPlatform.BuildingBlocks.Common/TravelPlatform.BuildingBlocks.Common.csproj" />
+    <Project Path="src/BuildingBlocks/TravelPlatform.BuildingBlocks.Contracts/TravelPlatform.BuildingBlocks.Contracts.csproj" />
+    <Project Path="src/BuildingBlocks/TravelPlatform.BuildingBlocks.Logging/TravelPlatform.BuildingBlocks.Logging.csproj" />
+    <Project Path="src/BuildingBlocks/TravelPlatform.BuildingBlocks.Messaging/TravelPlatform.BuildingBlocks.Messaging.csproj" />
+    <Project Path="src/BuildingBlocks/TravelPlatform.BuildingBlocks.MultiTenancy/TravelPlatform.BuildingBlocks.MultiTenancy.csproj" />
+    <Project Path="src/BuildingBlocks/TravelPlatform.BuildingBlocks.Security/TravelPlatform.BuildingBlocks.Security.csproj" />
+    <Project Path="src/BuildingBlocks/TravelPlatform.BuildingBlocks.SharedKernel/TravelPlatform.BuildingBlocks.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/src/Gateway/">
+    <Project Path="src/Gateway/TravelPlatform.Gateway/TravelPlatform.Gateway.csproj" />
+  </Folder>
+  <Folder Name="/src/Host/">
+    <Project Path="src/Host/TravelPlatform.Host/TravelPlatform.Host.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Flight/">
+    <Project Path="src/Modules/Flight/TravelPlatform.Modules.Flight.Application/TravelPlatform.Modules.Flight.Application.csproj" />
+    <Project Path="src/Modules/Flight/TravelPlatform.Modules.Flight.Contracts/TravelPlatform.Modules.Flight.Contracts.csproj" />
+    <Project Path="src/Modules/Flight/TravelPlatform.Modules.Flight.Domain/TravelPlatform.Modules.Flight.Domain.csproj" />
+    <Project Path="src/Modules/Flight/TravelPlatform.Modules.Flight.Infrastructure/TravelPlatform.Modules.Flight.Infrastructure.csproj" />
+    <Project Path="src/Modules/Flight/TravelPlatform.Modules.Flight.Presentation/TravelPlatform.Modules.Flight.Presentation.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TravelPlatform.ArchitectureTests/TravelPlatform.ArchitectureTests.csproj" />
+    <Project Path="tests/TravelPlatform.IntegrationTests/TravelPlatform.IntegrationTests.csproj" />
+    <Project Path="tests/TravelPlatform.UnitTests/TravelPlatform.UnitTests.csproj" />
+  </Folder>
+</Solution>

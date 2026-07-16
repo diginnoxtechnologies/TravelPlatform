@@ -1,0 +1,6 @@
+@TravelPlatform.Host_HostAddress = http://localhost:5042
+
+GET {{TravelPlatform.Host_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

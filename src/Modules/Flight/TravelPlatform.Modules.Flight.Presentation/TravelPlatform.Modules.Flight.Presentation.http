@@ -1,0 +1,6 @@
+@TravelPlatform.Modules.Flight.Presentation_HostAddress = http://localhost:5057
+
+GET {{TravelPlatform.Modules.Flight.Presentation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
